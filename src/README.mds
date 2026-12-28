@@ -1,41 +1,102 @@
-doc "Awesome Name" {
+doc "Awesome Malaysia Travel" {
   badges [
-    custom("Awesome Lists", "https://srv-cdn.himpfen.io/badges/awesome-lists/awesomelists-flat.svg", "https://github.com/awelist/awesome"),
-    custom("Support Open Work", "https://img.shields.io/badge/Support-Open%20Work-0A0A0A?style=flat&logo=github", "https://github.com/awelist/support"),
+    custom("Awesome Travel", "https://srv-cdn.himpfen.io/badges/awesome-travel/awesometravel-flat.svg", "https://github.com/awelist/awesome-travel"),
     custom("GitHub Sponsor", "https://srv-cdn.himpfen.io/badges/github/github-flat.svg", "https://github.com/sponsors/awelist"),
     custom("Buy Me a Coffee", "https://srv-cdn.himpfen.io/badges/buymeacoffee/buymeacoffee-flat.svg", "https://buymeacoffee.com/awesomelists"),
     custom("Ko-Fi", "https://srv-cdn.himpfen.io/badges/kofi/kofi-flat.svg", "https://ko-fi.com/awesomelists"),
-    custom("PayPal", "https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg", "https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ"),
     custom("X", "https://srv-cdn.himpfen.io/badges/twitter/twitter-flat.svg", "https://x.com/awelist"),
     custom("Facebook", "https://srv-cdn.himpfen.io/badges/facebook-pages/facebook-pages-flat.svg", "https://www.facebook.com/awesomelists")
   ]
   toc = auto
 
-  | 📌 This repository is archived with Zenodo and can be cited using the DOI above.
+  | [![PayPal](https://srv-cdn.himpfen.io/badges/paypal/paypal-flat.svg)](https://www.paypal.com/donate/?hosted_button_id=3LLKRXJU44EJJ) <br />
   |
-  | > A curated list of resources for
+  | > A curated list of resources for traveling in Malaysia, covering official tourism boards, transport networks, regional guides, national parks, and digital nomad resources.
   |
-  | Statement about the importance of the topic. Statement about who the list is intended for.
+  | Malaysia is a culturally diverse Southeast Asian destination bridging the Malay Peninsula and the island of Borneo, renowned for its modern capital, ancient rainforests, and multicultural culinary heritage. This list is intended for international travelers, digital nomads, wildlife explorers, and cultural heritage researchers.
   |
-  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/brandonhimpfen)._
+  | _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.com/sponsors/awelist)._
 
-  section "Section" {
-    | About this section. Keep this short and focused on what the resources represent.
+  section "Official & Planning" {
+    | Essential official government entry portals, tourism boards, immigration requirements, and weather services.
     |
-    | - [Example Project One](https://example.com/project-one) — Short, neutral description of what this resource does.
-    | - [Example Project Two](https://example.com/project-two) — Short, neutral description of what this resource does.
+    | - [Tourism Malaysia (Official Portal)](https://www.malaysia.travel/) - Official national tourism board portal featuring destination highlights, event calendars, and cultural itineraries.
+    | - [Malaysia Digital Arrival Card (MDAC) Portal](https://imigresen-online.imi.gov.my/mdac/main) - Official immigration pre-arrival registration system required for international visitors entering Malaysia.
+    | - [Malaysia Ministry of Tourism, Arts and Culture (MOTAC)](https://www.motac.gov.my/) - Official government ministry regulating tourism standards, licensed tour operators, and heritage sites.
+    | - [Malaysian Meteorological Department (MetMalaysia)](https://www.met.gov.my/) - Official national weather service providing monsoon forecasts, regional climate warnings, and radar tracking.
   }
 
-  section "Another Section" {
-    section "Subsection" {
-      | - [Example Tool One](https://example.com/tool-one) — Short, neutral description of what this resource does.
-      | - [Example Tool Two](https://example.com/tool-two) — Short, neutral description of what this resource does.
+  section "Transportation" {
+    | Navigating intercity rail networks, domestic aviation, rapid transit systems, and bus services.
+    |
+    | - [KTMB (Keretapi Tanah Melayu Berhad)](https://www.ktmb.com.my/) - National railway operator managing the ETS intercity electric train service and KTM Komuter lines across Peninsular Malaysia.
+    | - [Malaysia Airlines](https://www.malaysiaairlines.com/) - National flag carrier operating domestic and international flights connecting Kuala Lumpur International Airport (KUL) with regional hubs.
+    | - [AirAsia](https://www.airasia.com/) - Major low-cost carrier operating extensive domestic and regional routes across Southeast Asia.
+    | - [Rapid KL Public Transport](https://myrapid.com.my/) - Official transit operator for Kuala Lumpur's LRT, MRT, monorail, and bus networks using Touch 'n Go cards.
+  }
+
+  section "Destinations & Regions" {
+    section "Kuala Lumpur & Selangor" {
+      | - [Visit Kuala Lumpur](https://www.visitkl.gov.my/) - Official municipal tourism portal for exploring the Petronas Twin Towers, historic Merdeka Square, and culinary night markets.
+      | - [Batu Caves Official Guide](https://www.malaysia.travel/) - Visitor portal for exploring the iconic limestone caves, Hindu shrines, and giant golden Murugan statue just outside KL.
+    }
+
+    section "Penang & Northern Region" {
+      | - [Penang Global Tourism](https://mypenang.gov.my/) - Official regional portal for George Town's UNESCO heritage shophouses, street art trails, and world-renowned hawker food centers.
+      | - [Langkawi Development Authority (LADA)](https://www.lada.gov.my/) - Official visitor guide for Langkawi's duty-free island beaches, geopark cable cars, and mangrove boat tours.
+    }
+
+    section "Borneo (Sabah & Sarawak)" {
+      | - [Sabah Tourism Board](https://www.sabahtourism.com/) - Official regional hub for climbing Mount Kinabalu, Sepilok orangutan rehabilitation, and Sipadan diving adventures.
+      | - [Sarawak Tourism Board](https://sarawaktourism.com/) - Official travel guide for Kuching's cultural heritage, Bako National Park, and Mulu Caves UNESCO site.
+    }
+
+    section "East Coast Islands & Highlands" {
+      | - [Visit Pahang / Cameron Highlands](https://www.pahangtourism.com.my/) - Regional tourism guide for tea plantations, strawberry farms, and cool mountain hiking trails.
+      | - [Perhentian & Redang Islands Guide](https://www.malaysia.travel/) - Visitor portal for crystal-clear coral diving and marine parks off the Terengganu coast.
     }
   }
 
+  section "Digital Nomad & Remote Work" {
+    | Resources for long-term travelers and remote professionals taking advantage of Malaysia's DE Rantau nomad pass.
+    |
+    | - [Malaysia Digital Nomad Pass (MDEC DE Rantau)](https://mdec.my/derantau/) - Official government digital nomad visa program offering long-term residency and coworking ecosystem benefits.
+    | - [Komune Co-working Kuala Lumpur](https://www.komune.com.my/) - Popular community workspace and hub for remote professionals and startups in the Klang Valley.
+  }
+
+  section "Safety & Emergency Services" {
+    | Practical advice on emergency contact numbers, medical support, and local laws.
+    |
+    | - [Malaysia Emergency Hotline (999)](https://www.999.gov.my/) - Direct national emergency response dispatch for police, ambulance, and fire services.
+    | - [Tourist Police Malaysia](https://www.malaysia.travel/) - Dedicated police assistance division supporting international visitors in major urban and tourist zones.
+  }
+
   section "Related Awesome Lists" {
-    | - [Awesome Example One](https://example.com/awesome-one) — Short, neutral description of the related list.
-    | - [Awesome Example Two](https://example.com/awesome-two) — Short, neutral description of the related list.
+    | - [awesome-travel](https://github.com/awelist/awesome-travel)
+    | - [awesome-argentina-travel](https://github.com/awelist/awesome-argentina-travel)
+    | - [awesome-australia-travel](https://github.com/awelist/awesome-australia-travel)
+    | - [awesome-brazil-travel](https://github.com/awelist/awesome-brazil-travel)
+    | - [awesome-chile-travel](https://github.com/awelist/awesome-chile-travel)
+    | - [awesome-china-travel](https://github.com/awelist/awesome-china-travel)
+    | - [awesome-costa-rica-travel](https://github.com/awelist/awesome-costa-rica-travel)
+    | - [awesome-croatia-travel](https://github.com/awelist/awesome-croatia-travel)
+    | - [awesome-czech-republic-travel](https://github.com/awelist/awesome-czech-republic-travel)
+    | - [awesome-denmark-travel](https://github.com/awelist/awesome-denmark-travel)
+    | - [awesome-egypt-travel](https://github.com/awelist/awesome-egypt-travel)
+    | - [awesome-finland-travel](https://github.com/awelist/awesome-finland-travel)
+    | - [awesome-france-travel](https://github.com/awelist/awesome-france-travel)
+    | - [awesome-germany-travel](https://github.com/awelist/awesome-germany-travel)
+    | - [awesome-greece-travel](https://github.com/awelist/awesome-greece-travel)
+    | - [awesome-hungary-travel](https://github.com/awelist/awesome-hungary-travel)
+    | - [awesome-iceland-travel](https://github.com/awelist/awesome-iceland-travel)
+    | - [awesome-india-travel](https://github.com/awelist/awesome-india-travel)
+    | - [awesome-indonesia-travel](https://github.com/awelist/awesome-indonesia-travel)
+    | - [awesome-ireland-travel](https://github.com/awelist/awesome-ireland-travel)
+    | - [awesome-italy-travel](https://github.com/awelist/awesome-italy-travel)
+    | - [awesome-japan-travel](https://github.com/awelist/awesome-japan-travel)
+    | - [awesome-kenya-travel](https://github.com/awelist/awesome-kenya-travel)
+    | - [awesome-peru-travel](https://github.com/awelist/awesome-peru-travel)
+    | - [awesome-uruguay-travel](https://github.com/awelist/awesome-uruguay-travel)
   }
 
   section "Contribute" {
@@ -46,16 +107,5 @@ doc "Awesome Name" {
 
   section "License" {
     | [![CC0](https://mirrors.creativecommons.org/presskit/buttons/88x31/svg/cc-zero.svg)](https://creativecommons.org/publicdomain/zero/1.0/)
-  }
-
-  section "Maintenance" {
-    | This template includes GitHub Actions workflows for automated link checking:
-    |
-    | - **Links (PR)** checks Markdown links on pull requests.
-    | - **Links (Scheduled → Issue)** runs weekly and opens or updates an issue if it finds broken links.
-    |
-    | You can tune link checking behavior in `lychee.toml`.
-    |
-    | Automated checks: link checking (PR + weekly), duplicate URL detection, and a lightweight Awesome List lint.
   }
 }
